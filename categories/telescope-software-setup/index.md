@@ -18,7 +18,7 @@ category: Telescope Software Setup
 * Another option is to build a simple spectrometer program in *GNURadio*. Instructions for doing this are provided below under *Build a Simple Spectrometer in GNURadio*. These instructions include lessons on how to use *GNURadio* followed by basic lessons in digital signal processing (DSP) that introduce the processes used in the spectrometer. Then steps on how to build a simple spectrometer in *GNURadio* are provided.  
 
 **Warning-Novice Computer Users - Does *Ubuntu* or *Command Line Interface* sound new to you?**
-You may wish to read the following intro to the Ubuntu environment. [**What is Ubuntu?**](https://docs.google.com/document/d/14U9ANGS9YM3PnQY-n2ykO4uKVwVDf8NeHfauRmGDmw0/edit?usp=sharing) before you start downloading and setting up software.
+You may wish to read the following intro to the Ubuntu environment. [**What is Ubuntu?**]({{ site.baseurl }}/FilesUploaded/WhatIsAnUbuntu.pdf) before you start downloading and setting up software.
 
 **Acquire Necessary Software:**
 
